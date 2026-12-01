@@ -210,10 +210,8 @@ Support for the Republic: [+ pro_republic_disp +]%
 
 @paramilitaries
 
-= Dwitunggal
+= Dwitunggal <span style="position: absolute;right: 50%;top: 50px;font-size: 0.75em;">[?]</span>
 <hr>
-
-{!<div style="position: absolute;right: 50%;top: 50px;font-size: 0.75em;">[?]</div>!}
 
 <div style="display: flex;gap: 5px;margin-top: 5px;margin-bottom: 5px;margin-left: -3px;justify-content: center;">
 <img src="img/portraits/soekarno.jpg" alt="Soekarno" style="width: 45%;border: 5px solid var(--card-border-color);"> 
@@ -228,12 +226,12 @@ Support for the Republic: [+ pro_republic_disp +]%
 <div style="text-align: center;width: 50%;color: var(--unavailable-color);font-size: 0.8em;">*Vice President*</div>
 </div>
 <hr>
-<div style="text-align: center;">**Relations**</div> 
+<div style="text-align: center;margin: 5px 0px;">**Relations**</div> 
 <div style="display: flex;justify-content: left;">
 <div style="text-align: center;width: 50%;">[+ sukarno_relation : relationships +]</div>
 <div style="text-align: center;width: 50%;">[+ hatta_relation : relationships +]</div>
 </div>
-<div style="text-align: center;">**Confidence**</div> 
+<div style="text-align: center;margin: 5px 0px;">**Confidence**</div> 
 <div style="display: flex;justify-content: left;">
 <div style="text-align: center;width: 50%;">[+ sukarno_confidence : relationships +]</div>
 <div style="text-align: center;width: 50%;">[+ hatta_confidence : relationships +]</div>
